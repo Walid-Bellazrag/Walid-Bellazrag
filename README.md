@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Walid Bellazrag
 
-<!--
-**Walid-Bellazrag/Walid-Bellazrag** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Applied Mathematics graduate and an M2 AI & Data Science student at Paris Dauphine-PSL. I enjoy turning data into models whose predictions can be explained.
 
-Here are some ideas to get you started:
+In summer 2026, I interned as a software developer at Alliance Software, where I worked on a web application for intervention reports, with French/English text correction, electronic signature and archiving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- **House price prediction:** data cleaning, feature engineering and a combination of regression models (Python, Pandas, NumPy, Scikit-learn)
+- **Retail customer classification:** identifying high-spending customers with Random Forest, SMOTE and SHAP
+
+## Skills
+- **Languages:** Python, SQL, Java, C
+- **Data science:** Pandas, NumPy, Scikit-learn, SHAP
+- **Databases:** MySQL, PostgreSQL
+- **Tools:** Git, GitHub, VS Code, Jupyter
+
+## What I'm looking for
+A 6-month end-of-studies internship in Data Science or Data Engineering, starting February 2027.
+
+## Contact
+[LinkedIn](https://linkedin.com/in/walid-bellazrag) · walid.bellazrag06@gmail.com
