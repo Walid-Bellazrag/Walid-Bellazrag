@@ -16,7 +16,7 @@ In summer 2026, I interned as a software developer at Alliance Software, where I
 - **Tools:** Git, GitHub, VS Code, Jupyter
 
 ## What I'm looking for
-A 6-month end-of-studies internship in Data Science or Data Engineering, starting February 2027.
+A 6-month end-of-studies internship in Data Science or AI Engineering, starting February 2027.
 
 ## Contact
 [LinkedIn](https://linkedin.com/in/walid-bellazrag) · walid.bellazrag06@gmail.com
