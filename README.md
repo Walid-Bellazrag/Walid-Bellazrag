@@ -5,7 +5,7 @@ I'm an Applied Mathematics graduate and an M2 AI & Data Science student at Paris
 In summer 2026, I interned as a software developer at Alliance Software, where I worked on a web application for intervention reports, with French/English text correction, electronic signature and archiving.
 
 ## Projects
-- **[House price prediction](https://github.com/Walid-Bellazrag/house-prices-prediction):** data cleaning, feature engineering and a combination of regression models (Python, Pandas, NumPy, Scikit-learn)
+- **[House prices prediction](https://github.com/Walid-Bellazrag/house-prices-prediction):** data cleaning, feature engineering and a combination of regression models (Python, Pandas, NumPy, Scikit-learn)
 - **[Retail customer spending prediction](https://github.com/Walid-Bellazrag/retail-customer-classification):** predicting next year's high spenders with Random Forest and SHAP (SMOTE tested)
 - **[Electricity consumption forecasting](https://github.com/Walid-Bellazrag/electricity-forecasting):** day-ahead forecasting with an LSTM, compared with a linear model and simple rules (PyTorch)
 
