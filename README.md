@@ -7,7 +7,7 @@ In summer 2026, I interned as a software developer at Alliance Software, where I
 ## Projects
 - **[House prices prediction](https://github.com/Walid-Bellazrag/house-prices-prediction):** data cleaning, feature engineering and a combination of regression models (Python, Pandas, NumPy, Scikit-learn)
 - **[Retail customer spending prediction](https://github.com/Walid-Bellazrag/retail-customer-spending-prediction):** predicting next year's high spenders with Random Forest and SHAP (SMOTE tested)
-- **[Electricity consumption forecasting](https://github.com/Walid-Bellazrag/electricity-forecasting):** day-ahead forecasting with an LSTM, compared with a linear model and simple rules (PyTorch)
+- **[Electricity consumption forecasting](https://github.com/Walid-Bellazrag/electricity-consumption-forecasting):** day-ahead forecasting with an LSTM, compared with a linear model and simple rules (PyTorch)
 
 ## Skills
 - **Languages:** Python, SQL, Java, C
